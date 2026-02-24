@@ -120,8 +120,8 @@ Oyun deneyimini interaktif kılan yan mekanikler.
 ## 🌲 Diğer Yardımcı Sistemler
 Oynanışı çeşitlendiren ve hayat kalitesini artıran tamamlayıcı yapılar.
 
-* **Hayal Deresi:** Özel balıkçılık ve dinlenme alanı.
-* **Hızlı Ağaç Devirme:** Oduncu minyonları destekleyen pratik kesim mekaniği.
+* **Hayal Deresi:** Her gün 17.00'da Envanterinize bir kağıt verilicek o kağıtı -/warp hayalkuyu yazarak kuyuya attığınızda çeşitli ödüller kazanabilirsiniz.
+* **Hızlı Ağaç Devirme:** Tek vuruşta ağaç kırma mekaniği.
 * **Gelişmiş Arena:** PvP yeteneklerini sergileyebileceğin özel alan.
 
 <p align="center">
@@ -130,4 +130,4 @@ Oynanışı çeşitlendiren ve hayat kalitesini artıran tamamlayıcı yapılar.
 </p>
 
 ---
-<p align="center">© 2024 HayalSkyblock - Tüm Hakları Saklıdır.</p>
+<p align="center">© 2024 hayalmc.net - Tüm Hakları Saklıdır.</p>
